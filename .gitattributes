@@ -1,0 +1,9 @@
+# Preserve byte-for-byte data, model, rule and release checksums on Windows.
+* -text
+*.npz binary
+*.whl binary
+*.png binary
+*.pdf binary
+*.docx binary
+*.model linguist-generated=true
+research/results/* linguist-generated=true
