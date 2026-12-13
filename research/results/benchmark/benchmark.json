@@ -1,0 +1,231 @@
+{
+  "own": {
+    "summary": {
+      "yara_evaluated": 4,
+      "yara_matched": 0,
+      "yara_skipped": 0,
+      "yara_errors": 0,
+      "suspicious": 4,
+      "incomplete": 0,
+      "ml_evaluated": 4,
+      "ml_suspicious": 4,
+      "ml_skipped": 0,
+      "ml_errors": 0,
+      "entries": 4,
+      "pe_files": 4,
+      "test_files": 0,
+      "not_pe": 0,
+      "unparsed_mz": 0,
+      "skipped": 0,
+      "errors": 0,
+      "canceled_files": 0,
+      "bytes_hashed": 12455936,
+      "walk_completed": true,
+      "interrupted": false
+    },
+    "performance": {
+      "elapsed_seconds": 5.745604391000143,
+      "peak_process_tree_rss_bytes": 339091456,
+      "peak_sample_interval_seconds": 0.1,
+      "exit_code": 0,
+      "platform": "linux"
+    },
+    "files": [
+      {
+        "name": "hello-x64.exe",
+        "sha256": "43945d8b049d74aea51acdf8af196abce18c1729398686768ea0657e094d98c7",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.993097704509434,
+          "threshold": 0.926869012691555
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "winscan-x64.exe",
+        "sha256": "3bf30caf324ae99fe9a51c6eab5ec8bcf8c5cb45f22c7fcf39b34ad95ed23fdd",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9807097990531655,
+          "threshold": 0.926869012691555
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "hello-x86.exe",
+        "sha256": "d39248a13be325e90c6c1c91eae89b2a42cbbf31a2ddad88ca7b7843dccc8199",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9869962073796005,
+          "threshold": 0.926869012691555
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "fileinfo-x64.exe",
+        "sha256": "3fbd5ef48e524bab160df71ab45ceeafbea8f713d1159267e7c98d89e785f116",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9908366811995252,
+          "threshold": 0.926869012691555
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "yara_evaluated": 4,
+      "yara_matched": 0,
+      "yara_skipped": 0,
+      "yara_errors": 0,
+      "suspicious": 4,
+      "incomplete": 0,
+      "ml_evaluated": 4,
+      "ml_suspicious": 4,
+      "ml_skipped": 0,
+      "ml_errors": 0,
+      "entries": 4,
+      "pe_files": 4,
+      "test_files": 0,
+      "not_pe": 0,
+      "unparsed_mz": 0,
+      "skipped": 0,
+      "errors": 0,
+      "canceled_files": 0,
+      "bytes_hashed": 12455936,
+      "walk_completed": true,
+      "interrupted": false
+    },
+    "performance": {
+      "elapsed_seconds": 5.843182328000012,
+      "peak_process_tree_rss_bytes": 347422720,
+      "peak_sample_interval_seconds": 0.1,
+      "exit_code": 0,
+      "platform": "linux"
+    },
+    "files": [
+      {
+        "name": "hello-x86.exe",
+        "sha256": "d39248a13be325e90c6c1c91eae89b2a42cbbf31a2ddad88ca7b7843dccc8199",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9442957409633497,
+          "threshold": 0.5
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "fileinfo-x64.exe",
+        "sha256": "3fbd5ef48e524bab160df71ab45ceeafbea8f713d1159267e7c98d89e785f116",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9848172182242838,
+          "threshold": 0.5
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "winscan-x64.exe",
+        "sha256": "3bf30caf324ae99fe9a51c6eab5ec8bcf8c5cb45f22c7fcf39b34ad95ed23fdd",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.8639237741547884,
+          "threshold": 0.5
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      },
+      {
+        "name": "hello-x64.exe",
+        "sha256": "43945d8b049d74aea51acdf8af196abce18c1729398686768ea0657e094d98c7",
+        "ml": {
+          "status": "suspicious",
+          "score": 0.9818418588232707,
+          "threshold": 0.5
+        },
+        "yara": {
+          "status": "no_match"
+        },
+        "verdict": {
+          "status": "suspicious",
+          "reasons": [
+            "ML score at or above threshold",
+            "No configured YARA rule matched"
+          ],
+          "incomplete": false
+        }
+      }
+    ]
+  },
+  "scope": "Caller-supplied known-benign sample only. FPs here do not estimate population FPR. RSS is sampled process-tree sum and may double-count shared pages. Elapsed time includes startup."
+}
