@@ -1,0 +1,46 @@
+{
+  "model": "models/WinScan_PE.model",
+  "sha256": "d4f2cf59b2954f0d7692165aea266aaf9c6a3f24c69bfcb2b0c21addce35bb47",
+  "threshold": 0.926869012691555,
+  "feature_count": 2568,
+  "selection": "maximize validation recall subject to empirical validation FPR <= 0.01; ties: lower FPR then higher threshold",
+  "validation": {
+    "n": 2400,
+    "threshold": 0.926869012691555,
+    "tn": 1188,
+    "fp": 12,
+    "fn": 183,
+    "tp": 1017,
+    "precision": 0.9883381924198251,
+    "recall": 0.8475,
+    "f1": 0.9125168236877523,
+    "roc_auc": 0.9878534722222221,
+    "average_precision": 0.9881363625938093,
+    "fpr": 0.01,
+    "fpr_wilson_95": [
+      0.005729576190218534,
+      0.01739760440046169
+    ],
+    "recall_wilson_95": [
+      0.8260528264068602,
+      0.8667294281742391
+    ]
+  },
+  "parameters": {
+    "objective": "binary",
+    "n_estimators": 240,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 30,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 20261211,
+    "n_jobs": 2,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1
+  },
+  "train_seconds": 10.891282184999909,
+  "python": "3.14.10",
+  "lightgbm": "4.6.0"
+}

@@ -1,0 +1,17 @@
+{
+  "model_name": "EMBER2024_PE",
+  "model_repository": "https://huggingface.co/joyce8/EMBER2024-benchmark-models",
+  "model_revision": "e5b945dd90e1a1a1ec0cc07b3a17b52e9ba2d0c2",
+  "feature_repository": "https://github.com/FutureComputing4AI/EMBER2024",
+  "feature_revision": "0ef753e81d98bf209f71b03cd331dfc190b5b54d",
+  "feature_version": 3,
+  "feature_count": 2568,
+  "origin": "pretrained author-provided baseline; not trained by the WinScan project",
+  "assets": {
+    "models/EMBER2024_PE.model": "4252027863492ac138785c8c18576f43dad77d00faddc14e8c0072e8db419f99",
+    "ml/vendor/thrember-0.1.0-py3-none-any.whl": "1e56ca3a8e5168e8afa05242af0ae1101299c116dafb5f237e25f9e7731c676f",
+    "ml/vendor/oscrypto-1.3.0-py3-none-any.whl": "b1821359cc140e2282969f136af615dcf398bac1a7434e854a2a861d3aa2b227",
+    "rules/winscan.yar": "fe932461425ab44a9dc4222e195790c27b3f3c94e25695f24e0e48bd6d422d02"
+  },
+  "oscrypto_revision": "76bfdcb7285d856c44f8d0fbafe0ecca1c6d2f8b"
+}
