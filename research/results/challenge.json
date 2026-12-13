@@ -1,0 +1,15 @@
+{
+  "own": {
+    "rows": 1500,
+    "detected": 481,
+    "recall": 0.32066666666666666,
+    "threshold": 0.926869012691555
+  },
+  "baseline": {
+    "rows": 1500,
+    "detected": 1348,
+    "recall": 0.8986666666666666,
+    "threshold": 0.5
+  },
+  "note": "Malware-only convenience subset: precision, FPR and ROC-AUC are not defined here."
+}

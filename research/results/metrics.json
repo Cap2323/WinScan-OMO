@@ -1,0 +1,74 @@
+{
+  "own_validation": {
+    "n": 2400,
+    "threshold": 0.926869012691555,
+    "tn": 1188,
+    "fp": 12,
+    "fn": 183,
+    "tp": 1017,
+    "precision": 0.9883381924198251,
+    "recall": 0.8475,
+    "f1": 0.9125168236877523,
+    "roc_auc": 0.9878534722222221,
+    "average_precision": 0.9881363625938093,
+    "fpr": 0.01,
+    "fpr_wilson_95": [
+      0.005729576190218534,
+      0.01739760440046169
+    ],
+    "recall_wilson_95": [
+      0.8260528264068602,
+      0.8667294281742391
+    ]
+  },
+  "own_test": {
+    "n": 4800,
+    "threshold": 0.926869012691555,
+    "tn": 2375,
+    "fp": 25,
+    "fn": 423,
+    "tp": 1977,
+    "precision": 0.9875124875124875,
+    "recall": 0.82375,
+    "f1": 0.8982280781462971,
+    "roc_auc": 0.9903652777777778,
+    "average_precision": 0.9906112703273261,
+    "fpr": 0.010416666666666666,
+    "fpr_wilson_95": [
+      0.007065636196096959,
+      0.015332454419707764
+    ],
+    "recall_wilson_95": [
+      0.8079918289608705,
+      0.83847343367021
+    ]
+  },
+  "author_baseline_test": {
+    "n": 4800,
+    "threshold": 0.5,
+    "tn": 2355,
+    "fp": 45,
+    "fn": 54,
+    "tp": 2346,
+    "precision": 0.9811794228356336,
+    "recall": 0.9775,
+    "f1": 0.9793362554790231,
+    "roc_auc": 0.9983199652777778,
+    "average_precision": 0.9983136754543749,
+    "fpr": 0.01875,
+    "fpr_wilson_95": [
+      0.014042467858055425,
+      0.02499565525790581
+    ],
+    "recall_wilson_95": [
+      0.970759524828913,
+      0.9827143374300554
+    ]
+  },
+  "notes": [
+    "Metrics apply to this bounded balanced convenience sample only.",
+    "Average precision is reported; it is not trapezoidal PR-AUC.",
+    "Baseline was trained by EMBER authors on the full training corpus.",
+    "Validation is used for threshold selection only; no test tuning."
+  ]
+}
