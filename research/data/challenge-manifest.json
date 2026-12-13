@@ -1,0 +1,19 @@
+{
+  "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/challenge.zip",
+  "members": [
+    "2023-09-24_2023-09-30_challenge_malicious.jsonl",
+    "2023-10-01_2023-10-07_challenge_malicious.jsonl",
+    "2023-10-08_2023-10-14_challenge_malicious.jsonl",
+    "2023-10-15_2023-10-21_challenge_malicious.jsonl",
+    "2023-10-22_2023-10-28_challenge_malicious.jsonl",
+    "2023-10-29_2023-11-04_challenge_malicious.jsonl",
+    "2023-11-05_2023-11-11_challenge_malicious.jsonl",
+    "2023-11-12_2023-11-18_challenge_malicious.jsonl",
+    "2023-11-19_2023-11-25_challenge_malicious.jsonl",
+    "2023-11-26_2023-12-02_challenge_malicious.jsonl"
+  ],
+  "selection": "first 1500 eligible unique PE malware feature rows; no representativeness claim",
+  "rows": 1500,
+  "sha256": "8fa2690bb43ba94da050130364dba89831fed47f53907d6d39efb3b60f747c98",
+  "bytes_transferred": 8454144
+}

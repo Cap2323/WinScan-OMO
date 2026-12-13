@@ -1,0 +1,326 @@
+{
+  "dataset": "joyce8/EMBER2024",
+  "revision": "3d23efef7c0f0b702c5024400cfff4c3744a3832",
+  "seed": 20261211,
+  "prefix_labeled_rows": 4000,
+  "per_class_per_member": 400,
+  "selection": "bounded weekly prefix, deterministic SHA ranking per class; convenience sample",
+  "feature_version": 3,
+  "feature_count": 2568,
+  "members": [
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Dot_Net",
+      "member": "2023-09-24_2023-09-30_Dot_Net_train.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 8454144,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_train.zip",
+      "sha256": "9661e0fdd519df37f6d81da3d366928933f91bb55c3bfb1192a48c81af8c7f43"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Dot_Net",
+      "member": "2024-03-10_2024-03-16_Dot_Net_train.jsonl",
+      "member_index": 24,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 10551296,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_train.zip",
+      "sha256": "b3af54d0f36c431b1f5f096abb8829d66dd0e8256ab2c6968eb6ddcdd525164d"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Dot_Net",
+      "member": "2024-07-28_2024-08-03_Dot_Net_train.jsonl",
+      "member_index": 44,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 8454144,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_train.zip",
+      "sha256": "4fb071359b4af3bc16c7efadc8461ee0500ad77f9069fa724afbac571a53a3be"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win32",
+      "member": "2023-09-24_2023-09-30_Win32_train.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 16842752,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_train.zip",
+      "sha256": "c35a48dd622d5e6a8376566ea2a3726c87255a16b75c7b723db549efb9b2b233"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win32",
+      "member": "2024-03-10_2024-03-16_Win32_train.jsonl",
+      "member_index": 24,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 18939904,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_train.zip",
+      "sha256": "33c75f14677d23700ac58217ed178ff62cb34d80a05f39c57f0f6d968e86fffe"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win32",
+      "member": "2024-07-28_2024-08-03_Win32_train.jsonl",
+      "member_index": 44,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 18939904,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_train.zip",
+      "sha256": "e8e6de729a1a9f87b3e3d1d909070357c55729f1457b77cbe617e2a9397c4ca6"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win64",
+      "member": "2023-09-24_2023-09-30_Win64_train.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 25231360,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_train.zip",
+      "sha256": "bacddad139bf7bb95fbe153f4e4624e74f95a55fad9bf47c8144d91e96ba091a"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win64",
+      "member": "2024-03-10_2024-03-16_Win64_train.jsonl",
+      "member_index": 24,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 27328512,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_train.zip",
+      "sha256": "f966567cde856536d8e83bc366f796566e7f97840bbb4c897df98ca7c83265ae"
+    },
+    {
+      "split": "train",
+      "source": "train",
+      "type": "Win64",
+      "member": "2024-07-28_2024-08-03_Win64_train.jsonl",
+      "member_index": 44,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 21037056,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_train.zip",
+      "sha256": "5c6a5103e4b0135f5665b3dc48862b777220fb1fbdbcaa0a3c8c462c2ebaca15"
+    },
+    {
+      "split": "validation",
+      "source": "train",
+      "type": "Dot_Net",
+      "member": "2024-09-15_2024-09-21_Dot_Net_train.jsonl",
+      "member_index": 51,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 8454144,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_train.zip",
+      "sha256": "4d31c075cd1110096ec75aed5a2bc0d4542b33be12276908856370d83dd4d0c9"
+    },
+    {
+      "split": "validation",
+      "source": "train",
+      "type": "Win32",
+      "member": "2024-09-15_2024-09-21_Win32_train.jsonl",
+      "member_index": 51,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 16842752,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_train.zip",
+      "sha256": "7c7b579c7002093b72e3ce5289f5287277199382baebd72b709abeb6dd75bc3a"
+    },
+    {
+      "split": "validation",
+      "source": "train",
+      "type": "Win64",
+      "member": "2024-09-15_2024-09-21_Win64_train.jsonl",
+      "member_index": 51,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 25231360,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_train.zip",
+      "sha256": "51d4a09a5b080a368459ed66e0b73f17476416e10a53ca4599100c045d2e2401"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Dot_Net",
+      "member": "2024-09-22_2024-09-28_Dot_Net_test.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 8454144,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_test.zip",
+      "sha256": "64de9aea676415c33d3ef90be63145792f6c091278c912d5bcf48134e5c7e96f"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Dot_Net",
+      "member": "2024-12-08_2024-12-14_Dot_Net_test.jsonl",
+      "member_index": 11,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 8454144,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Dot_Net_test.zip",
+      "sha256": "a7206136b09f924d5ba1209cd80105db54e0eec9fdbdd856f21960913552cb03"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Win32",
+      "member": "2024-09-22_2024-09-28_Win32_test.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 14745600,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_test.zip",
+      "sha256": "0e7e41d762d5a922f1ab2ca999faf6b420c5055fe628c5361a558cbc949a2647"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Win32",
+      "member": "2024-12-08_2024-12-14_Win32_test.jsonl",
+      "member_index": 11,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 18939904,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win32_test.zip",
+      "sha256": "c77fd348b78c2522b233f0f65728c729481cd6fe217e43293ba061739e29a763"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Win64",
+      "member": "2024-09-22_2024-09-28_Win64_test.jsonl",
+      "member_index": 0,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 23134208,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_test.zip",
+      "sha256": "ac98f98269dfd8654c4ea84385f83a6838e2e214180c7dacef6be3a525dad01f"
+    },
+    {
+      "split": "test",
+      "source": "test",
+      "type": "Win64",
+      "member": "2024-12-08_2024-12-14_Win64_test.jsonl",
+      "member_index": 11,
+      "rows_read": 4000,
+      "selected": 800,
+      "class_counts": {
+        "0": 400,
+        "1": 400
+      },
+      "bytes_transferred": 23134208,
+      "url": "https://huggingface.co/datasets/joyce8/EMBER2024/resolve/3d23efef7c0f0b702c5024400cfff4c3744a3832/Win64_test.zip",
+      "sha256": "5a59855cfff262a4dbdcd6c5b90195d2ef04e020d5d5d6c5c106eee0fc85fffc"
+    }
+  ],
+  "splits": {
+    "train": {
+      "rows": 7200,
+      "benign": 3600,
+      "malware": 3600,
+      "first_timestamp": 1695515022,
+      "last_timestamp": 1722725948,
+      "sha256": "8acbe4447f1f5aeb5c59b7378c56bf46134a63f002cab12f706bd6ce24b11d73"
+    },
+    "validation": {
+      "rows": 2400,
+      "benign": 1200,
+      "malware": 1200,
+      "first_timestamp": 1726358416,
+      "last_timestamp": 1726963100,
+      "sha256": "05f899cd9d9997a4de9131dd0ada7ee266b23ba857271464d0feb4f92ef1ee79"
+    },
+    "test": {
+      "rows": 4800,
+      "benign": 2400,
+      "malware": 2400,
+      "first_timestamp": 1726963487,
+      "last_timestamp": 1734220660,
+      "sha256": "de6ac7740aa80171944807f8e1b4490481fe5eb17030a73983bf2f2094239daf"
+    }
+  }
+}
